@@ -1,0 +1,21 @@
+title: "Cadlion / Core Subsector Atlas"
+
+source:
+  sectors:
+    - name: "Core"
+      subsectors: ["M"]
+
+notes:
+  folder: .
+
+map:
+  show_hexes: true
+  show_names: true
+  show_uwp: true
+  show_route: true
+
+campaign:
+  route:
+    - Cadion
+    - Reel
+

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Traveller Atlas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header>
+    <h1 id="site-title">Traveller Atlas</h1>
+    <div class="toolbar">
+      <input id="search" placeholder="Search worlds, tags, UWP...">
+      <label><input type="checkbox" id="toggle-route" checked> route</label>
+      <label><input type="checkbox" id="toggle-uwp" checked> UWP</label>
+      <button id="reset-view">reset view</button>
+    </div>
+  </header>
+
+  <main class="panel-closed">
+    <section id="map-wrap">
+      <svg id="map" role="img" aria-label="Traveller subsector map"></svg>
+    </section>
+
+    <aside id="panel" hidden>
+      <button id="close-panel">×</button>
+      <div id="world-card"></div>
+    </aside>
+  </main>
+
+  <footer>
+    Unofficial non-commercial fan tool. Traveller is owned by Mongoose Publishing. World data from Traveller Map.
+  </footer>
+
+  <script src="assets/atlas.js"></script>
+</body>
+</html>
